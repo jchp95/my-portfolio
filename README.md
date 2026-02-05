@@ -1,75 +1,85 @@
-# Nuxt Content Starter
+# 🚀 Portfolio - Julio Cesar Hernández Pedraza
 
-Look at the [Nuxt Content documentation](https://content.nuxt.com) to learn more.
+Portfolio personal desarrollado con **Nuxt 4** y **Nuxt UI**, con un diseño moderno glassmorphism y efectos visuales interactivos.
 
-## Setup
+![Nuxt](https://img.shields.io/badge/Nuxt-4.3.0-00DC82?style=for-the-badge&logo=nuxt.js&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-3.5-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-Make sure to install dependencies:
+## ✨ Características
+
+- 🎨 **Diseño Glassmorphism** - Estilo moderno con blur y transparencias
+- 🌙 **Tema Dark** - Fondo negro con partículas brillantes animadas
+- ✨ **Iconos Flotantes** - Tecnologías animadas con efecto de difuminado
+- 🔦 **Efecto de Luz** - Luz circular que sigue el cursor del mouse
+- 📱 **Responsive** - Adaptado para móvil, tablet y desktop
+- 🎬 **Animaciones** - Transiciones suaves con Animate.css
+
+## 📄 Páginas
+
+| Ruta | Descripción |
+|------|-------------|
+| `/` | Página de inicio con hero, skills y presentación |
+| `/repositorios` | Proyectos y trabajos realizados |
+| `/sobre-mi` | Información personal y tecnologías |
+| `/cv` | Currículum vitae con experiencia y formación |
+
+## 🛠️ Stack Tecnológico
+
+- **Framework:** Nuxt 4
+- **UI Library:** Nuxt UI
+- **Estilos:** TailwindCSS
+- **Animaciones:** Animate.css
+- **Iconos:** Lucide Icons, Simple Icons
+
+## 🚀 Instalación
 
 ```bash
-# npm
+# Clonar repositorio
+git clone https://github.com/tu-usuario/portfolio.git
+
+# Instalar dependencias
 npm install
 
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
+# Iniciar servidor de desarrollo
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+## 📦 Scripts
 
-Build the application for production:
+| Comando | Descripción |
+|---------|-------------|
+| `npm run dev` | Inicia servidor de desarrollo en `localhost:3000` |
+| `npm run build` | Compila para producción |
+| `npm run generate` | Genera sitio estático |
+| `npm run preview` | Vista previa de producción |
 
-```bash
-# npm
-npm run build
+## 📁 Estructura del Proyecto
 
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
+```
+nuxt-app/
+├── app/
+│   ├── assets/css/      # Estilos globales
+│   ├── components/      # Componentes Vue
+│   ├── pages/           # Páginas de la aplicación
+│   └── app.vue          # Layout principal
+├── public/              # Archivos estáticos (CV, imágenes)
+├── nuxt.config.ts       # Configuración de Nuxt
+└── package.json
 ```
 
-Locally preview production build:
+## 👤 Autor
 
-```bash
-# npm
-npm run preview
+**Julio Cesar Hernández Pedraza**
 
-# pnpm
-pnpm preview
+- 📧 Email: juliohp1995@gmail.com
+- 💼 LinkedIn: [julio-cesar-hernández-pedraza](https://www.linkedin.com/in/julio-cesar-hernández-pedraza-b16684175/)
+- 📱 WhatsApp: +53 56134605
 
-# yarn
-yarn preview
+## 📝 Licencia
 
-# bun
-bun run preview
-```
+Este proyecto está bajo la Licencia MIT.
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+---
+
+⭐ Si te gusta este proyecto, ¡dale una estrella!
